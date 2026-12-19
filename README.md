@@ -1,6 +1,6 @@
 # Cartoon Zombies
 
-3D zombie-overlevelsesspill laget i Unity som gruppeeksamen i emnet **PG2202 Spillprogrammering** ved Høyskolen Kristiania, våren 2026. Gruppe 8 (kandidatnummer 7, 39, 66).
+3D zombie-overlevelsesspill laget i Unity som gruppeprosjekt i emnet **PG2202 Spillprogrammering** ved Høyskolen Kristiania, våren 2026. Vi var tre på gruppa.
 
 Spilleren beveger seg gjennom to ulike baner — en by og en strand/skog — mens zombier spawner i bølger og må bekjempes. Spillet har full meny- og speil-flyt (start → spill → game over / seier), lagring av high score, og et oppdragssystem som guider spilleren med et kompass.
 
@@ -42,4 +42,4 @@ Selve Unity-prosjektet ligger under `MittProsjekt/My project/`.
 
 ## Kontekst
 
-Eksamensbesvarelsen ble levert i gruppe. Denne repoen inneholder min kopi av gruppens felles kode.
+Prosjektet ble laget i gruppe. Dette repoet er min kopi av gruppens felles kode.
